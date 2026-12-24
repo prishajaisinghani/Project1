@@ -14,7 +14,7 @@ int main() {
 
         while (i <= num - 1) {
 
-            if (num % i == 0) {
+            if (num % i == 0) { // For 4, i remained 2 because break stopped the loop. So i == num is FALSE
                 break;
             }
 
