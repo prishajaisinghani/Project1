@@ -6,11 +6,11 @@ int main() {
     int n;
     cin >> n;
 
-    int num = 2;
+    int num = 2; // The number whose prime status we are checking
 
     while (num <= n) {
 
-        int i = 2;
+        int i = 2; //The number we are using to divide num
 
         while (i <= num - 1) {
 
@@ -21,7 +21,7 @@ int main() {
             i = i + 1;
         }
 
-        if (i == num) {
+        if (i == num) { // For eg 5, i reached 5 because no divisor was found. So i == num is TRUE.
             cout << num << ' ';
         }
 
